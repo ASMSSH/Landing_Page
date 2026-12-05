@@ -8,20 +8,20 @@
 - [x] **Draft PR 생성** `웹 아이콘을 Vite 기본 로고에서 앱 아이콘으로 교체(SSH-644)`, base `dev` → PR #44
 
 ## 1. 구조화 데이터 로고, spec 1절
-- [ ] `Project/public/logo.png` 추가
-- [ ] `Project/index.html` JSON-LD `logo`를 `/logo.png`로
-- [ ] **커밋** `fix: 구조화 데이터 로고를 Vite 로고에서 앱 아이콘으로 교체`
+- [x] `Project/public/logo.png` 추가
+- [x] `Project/index.html` JSON-LD `logo`를 `/logo.png`로
+- [x] **커밋** `fix: 구조화 데이터 로고를 Vite 로고에서 앱 아이콘으로 교체`
 
 ## 2. 탭과 홈 화면 아이콘, spec 2절
-- [ ] `Project/public/favicon.ico`, `icon-192.png`, `apple-touch-icon.png` 추가
-- [ ] `Project/index.html` 아이콘 `<link>`를 세 줄로 교체
-- [ ] `Project/public/favicon.svg` 삭제
-- [ ] **커밋** `fix: 탭과 홈 화면 아이콘을 앱 아이콘으로 교체하고 Vite 로고 삭제`
+- [x] `Project/public/favicon.ico`, `icon-192.png`, `apple-touch-icon.png` 추가
+- [x] `Project/index.html` 아이콘 `<link>`를 세 줄로 교체
+- [x] `Project/public/favicon.svg` 삭제
+- [x] **커밋** `fix: 탭과 홈 화면 아이콘을 앱 아이콘으로 교체하고 Vite 로고 삭제`
 
 ## 3. 검증, spec 「검증」
-- [ ] `npm run build`, `npm run lint`, `npm test`
-- [ ] `vite preview`에서 네 주소 curl, `dist/index.html` 확인
-- [ ] 탭 미리보기 `docs/spec/SSH-644/tab-preview.png`
+- [x] `npm run build`, `npm run lint`, `npm test`. 테스트 97개 통과, lint 경고는 기존 `ApplyContext.tsx` 것 하나
+- [x] `vite preview`에서 네 주소 curl. 모두 200 이미지 타입, 받은 `favicon.ico`가 커밋한 파일과 같다. 지운 `/favicon.svg`는 HTML. `dist/index.html`의 `<link>` 세 줄과 `logo` 확인
+- [x] 탭 미리보기 `docs/spec/SSH-644/tab-preview.png`. 브라우저 캡처가 아니라 같은 크기로 그린 그림
 - [ ] Vercel 프리뷰에서 네 주소 curl
 - [ ] 배포 후 프로덕션 확인. 사람이 dev에서 main으로 올린 뒤
 
