@@ -22,7 +22,7 @@
 - [x] `npm run build`, `npm run lint`, `npm test`. 테스트 97개 통과, lint 경고는 기존 `ApplyContext.tsx` 것 하나
 - [x] `vite preview`에서 네 주소 curl. 모두 200 이미지 타입, 받은 `favicon.ico`가 커밋한 파일과 같다. 지운 `/favicon.svg`는 HTML. `dist/index.html`의 `<link>` 세 줄과 `logo` 확인
 - [x] 탭 미리보기 `docs/spec/SSH-644/tab-preview.png`. 브라우저 캡처가 아니라 같은 크기로 그린 그림
-- [ ] Vercel 프리뷰에서 네 주소 curl
+- [x] Vercel 프리뷰에서 네 주소 curl. 모두 200 이미지 타입, 지운 `/favicon.svg`는 HTML
 - [ ] 배포 후 프로덕션 확인. 사람이 dev에서 main으로 올린 뒤
 
 ## 4. 마무리
