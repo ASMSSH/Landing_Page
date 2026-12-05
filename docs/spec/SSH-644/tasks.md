@@ -3,9 +3,9 @@
 `spec.md`를 커밋 단위로 쪼갠 것. 번호는 spec의 절과 맞췄다. Vite 로고를 가리키는 곳을 먼저 옮기고, 파일은 마지막에 지운다.
 
 ## 0. 문서, 브랜치 `fix/SSH-644` (base: `dev`)
-- [ ] spec.md, tasks.md
-- [ ] **커밋** `docs: SSH-644 spec, tasks 작성`
-- [ ] **Draft PR 생성** `웹 아이콘을 Vite 기본 로고에서 앱 아이콘으로 교체(SSH-644)`, base `dev`
+- [x] spec.md, tasks.md
+- [x] **커밋** `docs: SSH-644 spec, tasks 작성`
+- [x] **Draft PR 생성** `웹 아이콘을 Vite 기본 로고에서 앱 아이콘으로 교체(SSH-644)`, base `dev` → PR #44
 
 ## 1. 구조화 데이터 로고, spec 1절
 - [ ] `Project/public/logo.png` 추가
